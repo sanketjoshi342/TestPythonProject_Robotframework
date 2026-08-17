@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.7 on win32)" generated="2026-08-17T09:16:19.021165" rpa="false" schemaversion="5">
+<suite id="s1" name="TestCase1" source="C:\Users\Sanket Joshi\PycharmProjects\TestPythonProject\Test\TestCase1.robot">
+<test id="s1-t1" name="Validate Un successful Login" line="7">
+<kw name="open the browser with the Mortgage payment url">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-08-17T09:16:19.381755" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-08-17T09:16:19.361020" elapsed="2.999055"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-08-17T09:16:22.360812" level="INFO">Opening url 'https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Ftag%3Dmsndeskabkin-21%26ref%3Dnav_signin%26adgrpid%3D1317216540160148%26hvadid%3D82326366570442%26hvnetw%3Do%26hvqmt%3De%26hvbmt%3Dbe%26hvdev%3Dc%26hvlocint%3D%26hvlocphy%3D149333%26hvtargid%3Dkwd-82326918609608%3Aloc-90%26hydadcr%3D5623_2502677%26mcid%3Df13fcffd1964377ea436bb8da9e6f147%26msclkid%3D2d5a1ddf1c261857bedf775d9d985296&amp;openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.assoc_handle=inflex&amp;openid.mode=checkid_setup&amp;openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0'</msg>
+<arg>https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Ftag%3Dmsndeskabkin-21%26ref%3Dnav_signin%26adgrpid%3D1317216540160148%26hvadid%3D82326366570442%26hvnetw%3Do%26hvqmt%3De%26hvbmt%3Dbe%26hvdev%3Dc%26hvlocint%3D%26hvlocphy%3D149333%26hvtargid%3Dkwd-82326918609608%3Aloc-90%26hydadcr%3D5623_2502677%26mcid%3Df13fcffd1964377ea436bb8da9e6f147%26msclkid%3D2d5a1ddf1c261857bedf775d9d985296&amp;openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.assoc_handle=inflex&amp;openid.mode=checkid_setup&amp;openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-08-17T09:16:22.360495" elapsed="1.091212"/>
+</kw>
+<status status="PASS" start="2026-08-17T09:16:19.360354" elapsed="4.091493"/>
+</kw>
+<status status="PASS" start="2026-08-17T09:16:19.359711" elapsed="4.092560"/>
+</test>
+<doc>To validate the login form</doc>
+<status status="PASS" start="2026-08-17T09:16:19.022920" elapsed="4.430097"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TestCase1" id="s1" pass="1" fail="0" skip="0">TestCase1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
